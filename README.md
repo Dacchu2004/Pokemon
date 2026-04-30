@@ -2,35 +2,36 @@
 
 A responsive Pokémon encyclopedia built with React. Browse, search, filter, and favorite your Pokémon.
 
-🔗 **Live Demo:** [pokedex-lite.vercel.app](https://pokedex-lite.vercel.app) _(deploy pending)_
+🔗 **Live Demo:** [pokedex-lite.vercel.app](https://pokemon-sooty-zeta.vercel.app/)
 
 ---
 
 ## Screenshots
 
-| Home Page | Search & Filter | Detail View | Favorites |
-|-----------|----------------|-------------|-----------|
+| Home Page                 | Search & Filter                | Detail View             | Favorites                |
+| ------------------------- | ------------------------------ | ----------------------- | ------------------------ |
 | Browse all 1,350+ Pokémon | Search by name, filter by type | Stats, abilities, moves | Your personal collection |
 
 ---
 
 ## Tech Stack
 
-| Technology | Purpose | Why Chosen |
-|---|---|---|
-| **Vite** | Build tool | Fast HMR, modern ESM bundling |
-| **React.js** | UI library | Component architecture, virtual DOM |
-| **Tailwind CSS v4** | Styling | Utility-first, responsive design |
-| **shadcn/ui** | Component library | Owned code, accessible, customizable |
-| **React Router v6** | Routing | Client-side navigation |
-| **Context API + useReducer** | State management | Built-in, sufficient for scale |
-| **PokéAPI** | Data source | Comprehensive Pokémon data |
+| Technology                   | Purpose           | Why Chosen                           |
+| ---------------------------- | ----------------- | ------------------------------------ |
+| **Vite**                     | Build tool        | Fast HMR, modern ESM bundling        |
+| **React.js**                 | UI library        | Component architecture, virtual DOM  |
+| **Tailwind CSS v4**          | Styling           | Utility-first, responsive design     |
+| **shadcn/ui**                | Component library | Owned code, accessible, customizable |
+| **React Router v6**          | Routing           | Client-side navigation               |
+| **Context API + useReducer** | State management  | Built-in, sufficient for scale       |
+| **PokéAPI**                  | Data source       | Comprehensive Pokémon data           |
 
 ---
 
 ## Features
 
 ### Core
+
 - [x] Browse 1,350+ Pokémon in a responsive grid (1-4 columns)
 - [x] Paginated navigation with numbered pages and Previous/Next controls
 - [x] Search Pokémon by name with debounced input (300ms)
@@ -42,6 +43,7 @@ A responsive Pokémon encyclopedia built with React. Browse, search, filter, and
 - [x] Favorites count badge in navigation header
 
 ### Design & UX
+
 - [x] Skeleton loading placeholders (not spinners)
 - [x] Error states with retry button
 - [x] Empty state messages with CTAs
@@ -55,6 +57,7 @@ A responsive Pokémon encyclopedia built with React. Browse, search, filter, and
 - [x] Fallback sprites on image load errors
 
 ### Architecture
+
 - [x] Separated API layer (single responsibility)
 - [x] Custom hooks for data fetching (usePokemonList, usePokemonDetail, usePokemonTypes, useDebounce)
 - [x] Context + useReducer for global favorites state
@@ -67,6 +70,7 @@ A responsive Pokémon encyclopedia built with React. Browse, search, filter, and
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js 18+
 - npm
 
@@ -179,7 +183,8 @@ src/
 ## Author
 
 **Dharshan S**
-- GitHub: [github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+
+- GitHub: [github.com/Dacchu2004](https://github.com/Dacchu2004)
 
 ---
 
